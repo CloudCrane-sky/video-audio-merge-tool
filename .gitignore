@@ -1,0 +1,12 @@
+# 忽略日志文件
+*.log
+_debug.log
+
+# 忽略 ffmpeg 二进制文件（用户需自行下载）
+ffmpeg_bin/
+
+# 忽略输出文件夹
+merged/
+
+# 临时文件
+*.tmp
